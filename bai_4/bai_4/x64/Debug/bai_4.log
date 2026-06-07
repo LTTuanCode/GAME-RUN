@@ -1,0 +1,8 @@
+﻿  bai_4.cpp
+D:\THƯ MỤC LƯU\LAPTRINH\LAPTRINH\FILLE VISUAL STUDIO\bai_4\bai_4\bai_4.cpp(135,44): warning C4244: 'argument': conversion from 'int' to 'T', possible loss of data
+D:\THƯ MỤC LƯU\LAPTRINH\LAPTRINH\FILLE VISUAL STUDIO\bai_4\bai_4\bai_4.cpp(135,44): warning C4244:         with
+D:\THƯ MỤC LƯU\LAPTRINH\LAPTRINH\FILLE VISUAL STUDIO\bai_4\bai_4\bai_4.cpp(135,44): warning C4244:         [
+D:\THƯ MỤC LƯU\LAPTRINH\LAPTRINH\FILLE VISUAL STUDIO\bai_4\bai_4\bai_4.cpp(135,44): warning C4244:             T=float
+D:\THƯ MỤC LƯU\LAPTRINH\LAPTRINH\FILLE VISUAL STUDIO\bai_4\bai_4\bai_4.cpp(135,44): warning C4244:         ]
+D:\THƯ MỤC LƯU\LAPTRINH\LAPTRINH\FILLE VISUAL STUDIO\bai_4\bai_4\bai_4.cpp(301,34): warning C4244: 'initializing': conversion from 'int' to 'float', possible loss of data
+  bai_4.vcxproj -> D:\THƯ MỤC LƯU\LAPTRINH\LAPTRINH\FILLE VISUAL STUDIO\bai_4\x64\Debug\bai_4.exe
